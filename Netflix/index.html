@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body{
+        background-color: black;
+    }
+
+    #navbar{
+        height: 80px;
+        width: 100%;
+    }
+
+    #navbar>img{
+        padding: 10px;
+        position: absolute;
+        left: 50px;
+        top: 15px;
+    }
+
+    #navbar>ul{
+        display: flex;
+        list-style: none;
+        position: absolute;
+        top: 30px;
+        left: 240px;
+        color: white;
+        width: 600px; /* We add width because without width, the <ul> has NO extra space, so justify-content cannot work. */
+        justify-content: space-between;
+    }
+
+    #navbar>ul>li:hover{
+        cursor: pointer;
+        color: gray;
+    }
+    
+    a{
+        color: white;
+        text-decoration: none;
+    }
+
+    a:hover{
+        color: gray;
+    }
+
+    .row1{
+        height: 200px;
+        width: 100px;
+        display: flex;
+        gap: 20px;  
+    }
+
+    h2{
+        color: white;
+        padding-top: 10px;
+        padding-bottom: 20px;
+    }
+    
+    .small-container-1{
+        padding-left: 60px;
+    }
+
+
+        
+</style>
+
+
+<body>
+
+    
+    <div id="navbar">
+        <img src="./Netflix-logo.jpeg" alt="" width="160px" height="50px">
+        <ul>
+            <li>Home</li>
+            <a href="https://www.netflix.com/browse/genre/83"><li>Shows</li></a>
+            <a href="https://www.netflix.com/browse/genre/34399"><li>Movies</li></a>
+            <a href="https://www.netflix.com/games"><li>Games</li></a>
+            <a href="https://www.netflix.com/latest"><li>New & Popular</li></a>
+            <a href="https://www.netflix.com/browse/my-list"><li>My List</li></a>
+            <a href="https://www.netflix.com/browse/original-audio"><li>Browse by Language</li></a>
+        </ul>
+    </div>
+
+
+    <div class="video-container">
+        <img src="./Demon-Slayer.jpg" alt="" height="640" width="100%">
+    </div>
+
+
+
+<div class="small-container-1">
+    <h2>New On Netflix</h2>
+    <div class="row1">
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+    </div>
+
+    <h2>South Indian Cinema</h2>
+    <div class="row1">
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+        <img src="./Demon-Slayer.jpg" alt="" >
+    </div>
+</div>
+
+    
+
+    
+
+
+    
+</body>
+</html>

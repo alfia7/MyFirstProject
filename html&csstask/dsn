@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <style>
+    /* .plan{
+        display:flex;
+    } */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      line-height: 1.5;
+      background-color: rgb(229, 243, 255);
+    }
+    .container {
+      position: absolute;
+      top: 100px;
+      left: 600px;
+      background-color: white;
+      height: 550px;
+      width: 427px;
+      /* box-shadow: 2px 2px 2px 2px  black; */
+      border-radius: 10px;
+    }
+    .payments {
+      color: white;
+      background-color: rgb(0, 0, 206);
+      border: 2px solid blue;
+      padding: 10px 60px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin-left: 60px;
+      box-shadow: 2px 5px 2px aliceblue;
+    }
+    .music {
+      border-radius: 2px;
+      background-color: aliceblue;
+      height: 25px;
+      width: 25px;
+    }
+    .flex {
+      padding: 8px 20px;
+      background-color: rgb(235, 245, 255);
+      align-content: center;
+      display: flex;
+      justify-content: space-evenly;
+      margin-top: 20px;
+      margin-bottom: 30px;
+      border-radius: 10px;
+    }
+    .annual-plan {
+      display: flex;
+      flex-direction: column;
+      margin: 0;
+    }
+    .con-2 {
+      margin-left: 50px;
+      margin-right: 50px;
+    }
+    .con-2 > p {
+      text-align: center;
+      color: grey;
+      font-size: 17px;
+    }
+    .con-2 > h2 {
+      text-align: center;
+      margin-top: 10px;
+      margin-bottom: 10px;
+    }
+    .music {
+      align-self: center;
+    }
+    .cancel {
+      align-self: center;
+      margin-top: 20px;
+    padding-bottom: 20px;
+    }
+    .change{
+        align-self: center;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="main-image">
+        <img src="./mockfinal.png" alt="Header-image" />
+      </div>
+      <div class="con-2">
+        <h2>Order Summary</h2>
+        <p>
+          You can now listen to millions of songs, <br />audiobooks and podcasts
+          on any device <br />
+          anywhere you like
+        </p>
+        <div class="plan">
+          <div class="flex">
+            <img
+              src="./music-solid-full.svg"
+              height="20px"
+              width="20px"
+              alt=""
+              class="music"
+            />
+            <div class="annual-plan">
+              <p>
+                Annual Plan <br />
+                $59.99/year
+              </p>
+            </div>
+
+            <a href="#" class="change">change</a>
+          </div>
+        </div>
+        <a href="#" class="payments">Proceed to payment</a>
+        <p class="cancel">cancel order</p>
+      </div>
+    </div>
+  </body>
+</html>

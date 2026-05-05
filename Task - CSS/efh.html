@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume Card</title>
+    <style>
+
+        body{
+            background-color: #ffe9cc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .card{
+            width: 700px;
+            height: 500px;
+            background-color: white;
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            padding-left: 420px;     /* space for image */
+            padding-top: 30px;       /* space for text at top */
+            box-sizing: border-box;
+        }
+
+        .card img{
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;            /* FULL height image */
+            width: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .content h4{
+            margin: 0;
+            font-size: 14px;
+            letter-spacing: 3px;
+            color: #777;
+        }
+
+        .content h1{
+            margin: 10px 0 15px 0;
+            font-size: 28px;
+            width: 90%;
+        }
+
+        .content p{
+            width: 85%;
+            font-size: 14px;
+            color: #555;
+            line-height: 1.4;
+        }
+
+        .price{
+            margin-top: 25px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .old-price{
+            text-decoration: line-through;
+            color: gray;
+            font-size: 16px;
+            margin-left: 15px;
+        }
+
+        .btn{
+            margin-top: 25px;
+            padding: 15px 80px;
+            background-color: #3b7b3b;
+            color: white;
+            border-radius: 10px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        
+        <img src="./Purfume Bottle.jpg" alt="Perfume">
+
+        <div class="content">
+            <h4>PERFUME</h4>
+            <h1>Gabrielle Essence Eau De Parfum</h1>
+            <p>A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+            Perfumer-Creator for the House of CHANEL.</p>
+
+            <div class="price">$149.99 
+                <span class="old-price">$169.99</span>
+            </div>
+
+            <button class="btn">Add to Cart</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

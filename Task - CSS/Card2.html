@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            background-color: #FFEBCD; 
+            
+            display: flex;
+            justify-content: center;
+            
+        }
+
+        .parent{
+            height: 500px;
+            width: 700px;
+            background-color: white;
+            display: flex;
+            border-radius: 20px;
+
+            position: absolute; 
+            bottom: 15%; 
+            left:10;              
+            /*right: 15%;   */            
+            /*transform: translate(-50%, -50%);*/
+        }
+
+        .childleft>img{
+            height: 500px;
+            width: 350px;
+            border-radius: 20px;
+
+            
+        }
+        .childright{
+            margin-left: 20px;
+            
+             
+        }
+        .childright>h4{
+            font-size: 16px;
+            font-weight: 700;
+            font-family: Arial, sans-serif;
+            color: gray;
+            letter-spacing: 3px;
+        }
+
+        .childright h1{
+            font-size: 32px;
+            font-weight: 800;
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            line-height: 1.2;
+        }
+
+        .childright p{
+            font-size: 16px;
+            font-family: 'Poppins', sans-serif;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .pricing{
+            display: flex;
+           align-items: flex-end;
+        }
+
+
+        .pricing>.newprice {
+            font-size: 32px;       
+            font-weight: bold;     
+            color: #1eb885;       
+            letter-spacing: 1px;        
+              
+        }
+
+        .pricing>.oldprice {
+            font-size: 18px;
+            color: rgb(19, 19, 19);
+            text-decoration: line-through;
+            margin-left: 20px;/* space between new & old price */
+        }
+
+        .childright>button{
+            background-color: #3D8168; 
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        
+        
+            
+        
+
+
+        
+    </style>
+</head>
+<body>
+
+
+    <div class="parent">
+
+        <div class="childleft">
+            <img src="./Purfume Bottle.jpg" alt="">
+        </div>
+
+        <div class="childright">
+            <h4>PERFUME</h4>
+            <h1>Gabrielle Essence Eau De Parfum</h1>
+            <p>A floral, solar and voluptuous interpretation composed  by <br> Olivier Polge,Perfumer- <br> Creator for the House of <br> CHANEL.</p>
+            <div class="pricing">
+                <h1 class="newprice">$149.99</h1>
+                <h4 class="oldprice">$169.99</h4>
+            </div>
+            <button class="button">Add to Cart</button>  
+
+        </div>
+    </div>
+    
+
+    
+    
+</body>
+</html>
